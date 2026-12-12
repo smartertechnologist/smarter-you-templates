@@ -1,0 +1,46 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Test Sessions",
+  "titleField": "test-objective",
+  "fields": [
+    {
+      "id": "test-objective",
+      "label": "Test objective",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "product-area",
+      "label": "Product area",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "test-time",
+      "label": "Test time",
+      "type": "duration"
+    },
+    {
+      "id": "observations",
+      "label": "Observations",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Test sessions",
+      "calculation": "count"
+    },
+    {
+      "label": "Areas tested",
+      "calculation": "distinct",
+      "field": "product-area"
+    },
+    {
+      "label": "Test time logged",
+      "calculation": "sum",
+      "field": "test-time"
+    }
+  ]
+}

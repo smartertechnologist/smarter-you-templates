@@ -1,0 +1,42 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Design Critiques",
+  "titleField": "design-artifact",
+  "fields": [
+    {
+      "id": "design-artifact",
+      "label": "Design artifact",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "project",
+      "label": "Project",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "feedback",
+      "label": "Feedback",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "next-step",
+      "label": "Next step",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Critiques logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Projects reviewed",
+      "calculation": "distinct",
+      "field": "project"
+    }
+  ]
+}

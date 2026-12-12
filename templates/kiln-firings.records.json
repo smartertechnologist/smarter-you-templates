@@ -1,0 +1,51 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Kiln Firings",
+  "titleField": "firing-program",
+  "fields": [
+    {
+      "id": "firing-program",
+      "label": "Firing program",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "clay-body",
+      "label": "Clay body",
+      "type": "text"
+    },
+    {
+      "id": "pieces-fired",
+      "label": "Pieces fired",
+      "type": "number",
+      "required": true
+    },
+    {
+      "id": "firing-time",
+      "label": "Firing time",
+      "type": "duration"
+    },
+    {
+      "id": "result",
+      "label": "Result",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Firings logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Pieces fired",
+      "calculation": "sum",
+      "field": "pieces-fired"
+    },
+    {
+      "label": "Firing time logged",
+      "calculation": "sum",
+      "field": "firing-time"
+    }
+  ]
+}

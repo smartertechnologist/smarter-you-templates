@@ -1,0 +1,45 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Costume Fittings",
+  "titleField": "costume",
+  "fields": [
+    {
+      "id": "costume",
+      "label": "Costume",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "production",
+      "label": "Production",
+      "type": "text"
+    },
+    {
+      "id": "adjustment",
+      "label": "Adjustment",
+      "type": "text"
+    },
+    {
+      "id": "fitting-time",
+      "label": "Fitting time",
+      "type": "duration"
+    }
+  ],
+  "report": [
+    {
+      "label": "Fittings logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Costumes fitted",
+      "calculation": "distinct",
+      "field": "costume"
+    },
+    {
+      "label": "Fitting time logged",
+      "calculation": "sum",
+      "field": "fitting-time"
+    }
+  ]
+}

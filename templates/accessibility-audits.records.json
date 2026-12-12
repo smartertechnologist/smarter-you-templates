@@ -1,0 +1,58 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Accessibility Audits",
+  "titleField": "interface-area",
+  "fields": [
+    {
+      "id": "interface-area",
+      "label": "Interface area",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "assistive-mode",
+      "label": "Assistive mode",
+      "type": "choice",
+      "choices": [
+        "Screen reader",
+        "Keyboard",
+        "Magnification",
+        "Voice control",
+        "Other"
+      ]
+    },
+    {
+      "id": "new-issues-logged",
+      "label": "New issues logged",
+      "type": "number",
+      "required": true
+    },
+    {
+      "id": "audit-time",
+      "label": "Audit time",
+      "type": "duration"
+    }
+  ],
+  "report": [
+    {
+      "label": "Audit sessions",
+      "calculation": "count"
+    },
+    {
+      "label": "Areas audited",
+      "calculation": "distinct",
+      "field": "interface-area"
+    },
+    {
+      "label": "New issues logged",
+      "calculation": "sum",
+      "field": "new-issues-logged"
+    },
+    {
+      "label": "Audit time logged",
+      "calculation": "sum",
+      "field": "audit-time"
+    }
+  ]
+}

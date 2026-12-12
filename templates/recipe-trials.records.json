@@ -1,0 +1,41 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Recipe Trials",
+  "titleField": "dish",
+  "fields": [
+    {
+      "id": "dish",
+      "label": "Dish",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "variation",
+      "label": "Variation",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "result",
+      "label": "Result",
+      "type": "text"
+    },
+    {
+      "id": "next-adjustment",
+      "label": "Next adjustment",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Trials logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Dishes tested",
+      "calculation": "distinct",
+      "field": "dish"
+    }
+  ]
+}

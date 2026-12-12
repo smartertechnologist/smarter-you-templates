@@ -1,0 +1,56 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Appliance Service",
+  "titleField": "appliance",
+  "fields": [
+    {
+      "id": "appliance",
+      "label": "Appliance",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "service-performed",
+      "label": "Service performed",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "parts-cost",
+      "label": "Parts cost (one currency)",
+      "type": "number"
+    },
+    {
+      "id": "labour-cost",
+      "label": "Labour cost (same currency)",
+      "type": "number"
+    },
+    {
+      "id": "next-service-date",
+      "label": "Next service date",
+      "type": "date"
+    }
+  ],
+  "report": [
+    {
+      "label": "Service visits",
+      "calculation": "count"
+    },
+    {
+      "label": "Appliances serviced",
+      "calculation": "distinct",
+      "field": "appliance"
+    },
+    {
+      "label": "Parts cost logged",
+      "calculation": "sum",
+      "field": "parts-cost"
+    },
+    {
+      "label": "Labour cost logged",
+      "calculation": "sum",
+      "field": "labour-cost"
+    }
+  ]
+}

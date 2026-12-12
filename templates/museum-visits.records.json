@@ -1,0 +1,45 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Museum Visits",
+  "titleField": "venue",
+  "fields": [
+    {
+      "id": "venue",
+      "label": "Venue",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "exhibition",
+      "label": "Exhibition",
+      "type": "text"
+    },
+    {
+      "id": "highlight",
+      "label": "Highlight",
+      "type": "text"
+    },
+    {
+      "id": "visit-time",
+      "label": "Visit time",
+      "type": "duration"
+    }
+  ],
+  "report": [
+    {
+      "label": "Visits logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Venues visited",
+      "calculation": "distinct",
+      "field": "venue"
+    },
+    {
+      "label": "Visit time logged",
+      "calculation": "sum",
+      "field": "visit-time"
+    }
+  ]
+}

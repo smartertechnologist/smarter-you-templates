@@ -1,0 +1,41 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Field Observations",
+  "titleField": "observation",
+  "fields": [
+    {
+      "id": "observation",
+      "label": "Observation",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "site",
+      "label": "Site",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "conditions",
+      "label": "Conditions",
+      "type": "text"
+    },
+    {
+      "id": "follow-up",
+      "label": "Follow-up",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Observations logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Sites visited",
+      "calculation": "distinct",
+      "field": "site"
+    }
+  ]
+}

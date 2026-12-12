@@ -1,0 +1,51 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Repair Jobs",
+  "titleField": "job",
+  "fields": [
+    {
+      "id": "job",
+      "label": "Job",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "asset",
+      "label": "Asset",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "labour-time",
+      "label": "Labour time",
+      "type": "duration"
+    },
+    {
+      "id": "outcome",
+      "label": "Outcome",
+      "type": "choice",
+      "choices": [
+        "Repaired",
+        "Part ordered",
+        "Further work needed"
+      ]
+    }
+  ],
+  "report": [
+    {
+      "label": "Jobs logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Assets serviced",
+      "calculation": "distinct",
+      "field": "asset"
+    },
+    {
+      "label": "Labour time logged",
+      "calculation": "sum",
+      "field": "labour-time"
+    }
+  ]
+}

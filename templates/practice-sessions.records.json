@@ -1,0 +1,46 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Practice Sessions",
+  "titleField": "skill",
+  "fields": [
+    {
+      "id": "skill",
+      "label": "Skill",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "exercise",
+      "label": "Exercise",
+      "type": "text"
+    },
+    {
+      "id": "practice-time",
+      "label": "Practice time",
+      "type": "duration",
+      "required": true
+    },
+    {
+      "id": "observation",
+      "label": "Observation",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Practice sessions",
+      "calculation": "count"
+    },
+    {
+      "label": "Skills practiced",
+      "calculation": "distinct",
+      "field": "skill"
+    },
+    {
+      "label": "Practice time",
+      "calculation": "sum",
+      "field": "practice-time"
+    }
+  ]
+}

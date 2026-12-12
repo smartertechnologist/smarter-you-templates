@@ -1,0 +1,53 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Training Runs",
+  "titleField": "run-name",
+  "fields": [
+    {
+      "id": "run-name",
+      "label": "Run name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "distance",
+      "label": "Distance (km)",
+      "type": "number",
+      "required": true
+    },
+    {
+      "id": "running-time",
+      "label": "Running time",
+      "type": "duration"
+    },
+    {
+      "id": "terrain",
+      "label": "Terrain",
+      "type": "choice",
+      "choices": [
+        "Road",
+        "Trail",
+        "Track",
+        "Treadmill",
+        "Mixed"
+      ]
+    }
+  ],
+  "report": [
+    {
+      "label": "Runs logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Distance (km)",
+      "calculation": "sum",
+      "field": "distance"
+    },
+    {
+      "label": "Running time logged",
+      "calculation": "sum",
+      "field": "running-time"
+    }
+  ]
+}

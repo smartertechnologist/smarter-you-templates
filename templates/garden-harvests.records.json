@@ -1,0 +1,46 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Garden Harvests",
+  "titleField": "crop",
+  "fields": [
+    {
+      "id": "crop",
+      "label": "Crop",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "harvest-weight",
+      "label": "Harvest weight (kg)",
+      "type": "number",
+      "required": true
+    },
+    {
+      "id": "bed-or-plot",
+      "label": "Bed or plot",
+      "type": "text"
+    },
+    {
+      "id": "notes",
+      "label": "Notes",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Harvest entries",
+      "calculation": "count"
+    },
+    {
+      "label": "Crops harvested",
+      "calculation": "distinct",
+      "field": "crop"
+    },
+    {
+      "label": "Weight harvested (kg)",
+      "calculation": "sum",
+      "field": "harvest-weight"
+    }
+  ]
+}

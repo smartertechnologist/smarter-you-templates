@@ -1,0 +1,42 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Invoice Register",
+  "titleField": "invoice-reference",
+  "fields": [
+    {
+      "id": "invoice-reference",
+      "label": "Invoice reference",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "client",
+      "label": "Client",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "invoice-amount",
+      "label": "Invoice amount (one currency)",
+      "type": "number",
+      "required": true
+    },
+    {
+      "id": "payment-due",
+      "label": "Payment due",
+      "type": "date"
+    }
+  ],
+  "report": [
+    {
+      "label": "Invoices issued",
+      "calculation": "count"
+    },
+    {
+      "label": "Amount invoiced",
+      "calculation": "sum",
+      "field": "invoice-amount"
+    }
+  ]
+}

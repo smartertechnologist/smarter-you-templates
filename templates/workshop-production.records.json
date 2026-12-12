@@ -1,0 +1,46 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Workshop Production",
+  "titleField": "product",
+  "fields": [
+    {
+      "id": "product",
+      "label": "Product",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "batch-reference",
+      "label": "Batch reference",
+      "type": "text"
+    },
+    {
+      "id": "finished-units",
+      "label": "Finished units",
+      "type": "number",
+      "required": true
+    },
+    {
+      "id": "production-time",
+      "label": "Production time",
+      "type": "duration"
+    }
+  ],
+  "report": [
+    {
+      "label": "Batches logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Finished units",
+      "calculation": "sum",
+      "field": "finished-units"
+    },
+    {
+      "label": "Production time logged",
+      "calculation": "sum",
+      "field": "production-time"
+    }
+  ]
+}

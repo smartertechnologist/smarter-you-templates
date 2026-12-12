@@ -1,0 +1,46 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Lesson Delivery",
+  "titleField": "lesson",
+  "fields": [
+    {
+      "id": "lesson",
+      "label": "Lesson",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "class-or-group",
+      "label": "Class or group",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "teaching-time",
+      "label": "Teaching time",
+      "type": "duration"
+    },
+    {
+      "id": "reflection",
+      "label": "Reflection",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Lessons taught",
+      "calculation": "count"
+    },
+    {
+      "label": "Groups taught",
+      "calculation": "distinct",
+      "field": "class-or-group"
+    },
+    {
+      "label": "Teaching time logged",
+      "calculation": "sum",
+      "field": "teaching-time"
+    }
+  ]
+}

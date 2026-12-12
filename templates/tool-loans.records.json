@@ -1,0 +1,41 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Tool Loans",
+  "titleField": "tool",
+  "fields": [
+    {
+      "id": "tool",
+      "label": "Tool",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "borrower-label",
+      "label": "Borrower label",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "return-due",
+      "label": "Return due",
+      "type": "date"
+    },
+    {
+      "id": "condition-at-checkout",
+      "label": "Condition at checkout",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Loans made",
+      "calculation": "count"
+    },
+    {
+      "label": "Tools lent",
+      "calculation": "distinct",
+      "field": "tool"
+    }
+  ]
+}

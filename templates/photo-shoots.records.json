@@ -1,0 +1,45 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Photo Shoots",
+  "titleField": "shoot",
+  "fields": [
+    {
+      "id": "shoot",
+      "label": "Shoot",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "location",
+      "label": "Location",
+      "type": "text"
+    },
+    {
+      "id": "shooting-time",
+      "label": "Shooting time",
+      "type": "duration"
+    },
+    {
+      "id": "images-selected",
+      "label": "Images selected",
+      "type": "number"
+    }
+  ],
+  "report": [
+    {
+      "label": "Shoots logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Shooting time logged",
+      "calculation": "sum",
+      "field": "shooting-time"
+    },
+    {
+      "label": "Images selected",
+      "calculation": "sum",
+      "field": "images-selected"
+    }
+  ]
+}

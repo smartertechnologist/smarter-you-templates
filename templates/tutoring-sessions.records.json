@@ -1,0 +1,47 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Tutoring Sessions",
+  "titleField": "topic",
+  "fields": [
+    {
+      "id": "topic",
+      "label": "Topic",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "learner-alias",
+      "label": "Learner alias",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "teaching-time",
+      "label": "Teaching time",
+      "type": "duration",
+      "required": true
+    },
+    {
+      "id": "next-lesson",
+      "label": "Next lesson",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Sessions logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Learners taught",
+      "calculation": "distinct",
+      "field": "learner-alias"
+    },
+    {
+      "label": "Teaching time",
+      "calculation": "sum",
+      "field": "teaching-time"
+    }
+  ]
+}

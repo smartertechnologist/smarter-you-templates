@@ -1,0 +1,51 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Restore Drills",
+  "titleField": "dataset-alias",
+  "fields": [
+    {
+      "id": "dataset-alias",
+      "label": "Dataset alias",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "method",
+      "label": "Method",
+      "type": "text"
+    },
+    {
+      "id": "outcome",
+      "label": "Outcome",
+      "type": "choice",
+      "required": true,
+      "choices": [
+        "Verified",
+        "Partial",
+        "Failed"
+      ]
+    },
+    {
+      "id": "recovery-time",
+      "label": "Recovery time",
+      "type": "duration"
+    }
+  ],
+  "report": [
+    {
+      "label": "Drills logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Datasets tested",
+      "calculation": "distinct",
+      "field": "dataset-alias"
+    },
+    {
+      "label": "Recovery time logged",
+      "calculation": "sum",
+      "field": "recovery-time"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Account Reconciliations",
+  "titleField": "account-label",
+  "fields": [
+    {
+      "id": "account-label",
+      "label": "Account label",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "outcome",
+      "label": "Outcome",
+      "type": "choice",
+      "required": true,
+      "choices": [
+        "Balanced",
+        "Difference found",
+        "In progress"
+      ]
+    },
+    {
+      "id": "time-spent",
+      "label": "Time spent",
+      "type": "duration"
+    },
+    {
+      "id": "notes",
+      "label": "Notes",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Reconciliation sessions",
+      "calculation": "count"
+    },
+    {
+      "label": "Accounts logged",
+      "calculation": "distinct",
+      "field": "account-label"
+    },
+    {
+      "label": "Time logged",
+      "calculation": "sum",
+      "field": "time-spent"
+    }
+  ]
+}

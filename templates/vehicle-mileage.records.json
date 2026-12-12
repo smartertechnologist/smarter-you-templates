@@ -1,0 +1,42 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Vehicle Mileage",
+  "titleField": "trip-purpose",
+  "fields": [
+    {
+      "id": "trip-purpose",
+      "label": "Trip purpose",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "vehicle",
+      "label": "Vehicle",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "distance",
+      "label": "Distance (km)",
+      "type": "number",
+      "required": true
+    },
+    {
+      "id": "route-notes",
+      "label": "Route notes",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Journeys logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Distance logged (km)",
+      "calculation": "sum",
+      "field": "distance"
+    }
+  ]
+}

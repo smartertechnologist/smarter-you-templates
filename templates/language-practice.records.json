@@ -1,0 +1,53 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Language Practice",
+  "titleField": "activity",
+  "fields": [
+    {
+      "id": "activity",
+      "label": "Activity",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "language",
+      "label": "Language",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "skill",
+      "label": "Skill",
+      "type": "choice",
+      "choices": [
+        "Speaking",
+        "Listening",
+        "Reading",
+        "Writing"
+      ]
+    },
+    {
+      "id": "practice-time",
+      "label": "Practice time",
+      "type": "duration",
+      "required": true
+    }
+  ],
+  "report": [
+    {
+      "label": "Sessions logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Languages practiced",
+      "calculation": "distinct",
+      "field": "language"
+    },
+    {
+      "label": "Practice time",
+      "calculation": "sum",
+      "field": "practice-time"
+    }
+  ]
+}

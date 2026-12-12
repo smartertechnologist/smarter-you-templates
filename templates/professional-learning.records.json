@@ -1,0 +1,51 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Professional Learning",
+  "titleField": "activity",
+  "fields": [
+    {
+      "id": "activity",
+      "label": "Activity",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "format",
+      "label": "Format",
+      "type": "choice",
+      "choices": [
+        "Course",
+        "Workshop",
+        "Independent study",
+        "Conference"
+      ]
+    },
+    {
+      "id": "learning-time",
+      "label": "Learning time",
+      "type": "duration"
+    },
+    {
+      "id": "credits-earned",
+      "label": "Credits earned",
+      "type": "number"
+    }
+  ],
+  "report": [
+    {
+      "label": "Activities logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Learning time logged",
+      "calculation": "sum",
+      "field": "learning-time"
+    },
+    {
+      "label": "Credits logged",
+      "calculation": "sum",
+      "field": "credits-earned"
+    }
+  ]
+}

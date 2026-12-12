@@ -1,0 +1,47 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Parts Receipts",
+  "titleField": "part-code",
+  "fields": [
+    {
+      "id": "part-code",
+      "label": "Part code",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "units-accepted",
+      "label": "Units accepted",
+      "type": "number",
+      "required": true
+    },
+    {
+      "id": "units-rejected",
+      "label": "Units rejected",
+      "type": "number",
+      "required": true
+    },
+    {
+      "id": "storage-zone",
+      "label": "Storage zone",
+      "type": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Receipt lines",
+      "calculation": "count"
+    },
+    {
+      "label": "Accepted units",
+      "calculation": "sum",
+      "field": "units-accepted"
+    },
+    {
+      "label": "Rejected units",
+      "calculation": "sum",
+      "field": "units-rejected"
+    }
+  ]
+}

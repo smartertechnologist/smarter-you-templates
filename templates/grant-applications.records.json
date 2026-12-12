@@ -1,0 +1,42 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Grant Applications",
+  "titleField": "opportunity",
+  "fields": [
+    {
+      "id": "opportunity",
+      "label": "Opportunity",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "funder",
+      "label": "Funder",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "amount-requested",
+      "label": "Amount requested (one currency)",
+      "type": "number",
+      "required": true
+    },
+    {
+      "id": "expected-decision",
+      "label": "Expected decision",
+      "type": "date"
+    }
+  ],
+  "report": [
+    {
+      "label": "Applications submitted",
+      "calculation": "count"
+    },
+    {
+      "label": "Amount requested",
+      "calculation": "sum",
+      "field": "amount-requested"
+    }
+  ]
+}

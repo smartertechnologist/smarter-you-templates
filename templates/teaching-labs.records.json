@@ -1,0 +1,51 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Teaching Labs",
+  "titleField": "class-title",
+  "fields": [
+    {
+      "id": "class-title",
+      "label": "Class title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "id": "delivery-mode",
+      "label": "Delivery mode",
+      "type": "choice",
+      "choices": [
+        "In person",
+        "Remote",
+        "Hybrid"
+      ]
+    },
+    {
+      "id": "attendance-count",
+      "label": "Attendance count",
+      "type": "number",
+      "required": true
+    },
+    {
+      "id": "delivery-time",
+      "label": "Delivery time",
+      "type": "duration"
+    }
+  ],
+  "report": [
+    {
+      "label": "Classes delivered",
+      "calculation": "count"
+    },
+    {
+      "label": "Seat-attendances",
+      "calculation": "sum",
+      "field": "attendance-count"
+    },
+    {
+      "label": "Delivery time logged",
+      "calculation": "sum",
+      "field": "delivery-time"
+    }
+  ]
+}
