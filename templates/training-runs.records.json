@@ -8,18 +8,23 @@
       "id": "run-name",
       "label": "Run name",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Morning track laps",
+      "icon": "fitness"
     },
     {
       "id": "distance",
       "label": "Distance (km)",
       "type": "number",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. 5",
+      "icon": "distance"
     },
     {
       "id": "running-time",
       "label": "Running time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     },
     {
       "id": "terrain",

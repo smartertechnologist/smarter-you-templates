@@ -8,19 +8,24 @@
       "id": "trip-purpose",
       "label": "Trip purpose",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Site visit"
     },
     {
       "id": "vehicle",
       "label": "Vehicle",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Service van",
+      "icon": "transport"
     },
     {
       "id": "distance",
       "label": "Distance (km)",
       "type": "number",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. 28",
+      "icon": "distance"
     },
     {
       "id": "route-notes",

@@ -8,7 +8,9 @@
       "id": "class-title",
       "label": "Class title",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Intro to circuit testing",
+      "icon": "school"
     },
     {
       "id": "delivery-mode",
@@ -24,12 +26,14 @@
       "id": "attendance-count",
       "label": "Attendance count",
       "type": "number",
-      "required": true
+      "required": true,
+      "icon": "quantity"
     },
     {
       "id": "delivery-time",
       "label": "Delivery time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     }
   ],
   "report": [

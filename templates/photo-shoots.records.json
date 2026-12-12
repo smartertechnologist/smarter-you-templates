@@ -8,22 +8,28 @@
       "id": "shoot",
       "label": "Shoot",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Pottery studio portraits",
+      "icon": "art"
     },
     {
       "id": "location",
       "label": "Location",
-      "type": "text"
+      "type": "text",
+      "placeholder": "e.g. Riverside studio",
+      "icon": "location"
     },
     {
       "id": "shooting-time",
       "label": "Shooting time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     },
     {
       "id": "images-selected",
       "label": "Images selected",
-      "type": "number"
+      "type": "number",
+      "icon": "quantity"
     }
   ],
   "report": [

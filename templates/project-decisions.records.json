@@ -4,13 +4,46 @@
   "name": "Project Decisions",
   "titleField": "decision",
   "fields": [
-    { "id": "decision", "label": "Decision", "type": "text", "required": true },
-    { "id": "project", "label": "Project", "type": "text", "required": true },
-    { "id": "status", "label": "Status", "type": "choice", "choices": ["Proposed", "Accepted", "Superseded"] },
-    { "id": "rationale", "label": "Rationale", "type": "text" }
+    {
+      "id": "decision",
+      "label": "Decision",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Keep the existing search layout"
+    },
+    {
+      "id": "project",
+      "label": "Project",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Member portal",
+      "icon": "work"
+    },
+    {
+      "id": "status",
+      "label": "Status",
+      "type": "choice",
+      "choices": [
+        "Proposed",
+        "Accepted",
+        "Superseded"
+      ]
+    },
+    {
+      "id": "rationale",
+      "label": "Rationale",
+      "type": "text"
+    }
   ],
   "report": [
-    { "label": "Decisions logged", "calculation": "count" },
-    { "label": "Projects covered", "calculation": "distinct", "field": "project" }
+    {
+      "label": "Decisions logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Projects covered",
+      "calculation": "distinct",
+      "field": "project"
+    }
   ]
 }

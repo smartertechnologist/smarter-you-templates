@@ -8,7 +8,8 @@
       "id": "interface-area",
       "label": "Interface area",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Keyboard navigation"
     },
     {
       "id": "assistive-mode",
@@ -26,12 +27,14 @@
       "id": "new-issues-logged",
       "label": "New issues logged",
       "type": "number",
-      "required": true
+      "required": true,
+      "icon": "quantity"
     },
     {
       "id": "audit-time",
       "label": "Audit time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     }
   ],
   "report": [

@@ -8,19 +8,24 @@
       "id": "opportunity",
       "label": "Opportunity",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Community arts grant"
     },
     {
       "id": "funder",
       "label": "Funder",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Arts Council",
+      "icon": "group"
     },
     {
       "id": "amount-requested",
       "label": "Amount requested (one currency)",
       "type": "number",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. 1500",
+      "icon": "currency"
     },
     {
       "id": "expected-decision",

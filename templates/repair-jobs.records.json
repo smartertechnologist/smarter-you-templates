@@ -8,18 +8,23 @@
       "id": "job",
       "label": "Job",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Replace door hinge",
+      "icon": "work"
     },
     {
       "id": "asset",
       "label": "Asset",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Workshop cabinet",
+      "icon": "tools"
     },
     {
       "id": "labour-time",
       "label": "Labour time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     },
     {
       "id": "outcome",

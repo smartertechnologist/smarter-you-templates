@@ -8,12 +8,16 @@
       "id": "venue",
       "label": "Venue",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. City Museum",
+      "icon": "location"
     },
     {
       "id": "exhibition",
       "label": "Exhibition",
-      "type": "text"
+      "type": "text",
+      "placeholder": "e.g. Textiles through time",
+      "icon": "art"
     },
     {
       "id": "highlight",
@@ -23,7 +27,8 @@
     {
       "id": "visit-time",
       "label": "Visit time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     }
   ],
   "report": [

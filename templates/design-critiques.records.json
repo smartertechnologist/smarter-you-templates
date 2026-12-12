@@ -8,13 +8,17 @@
       "id": "design-artifact",
       "label": "Design artifact",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Sign-up flow",
+      "icon": "art"
     },
     {
       "id": "project",
       "label": "Project",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Member portal",
+      "icon": "work"
     },
     {
       "id": "feedback",

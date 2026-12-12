@@ -8,12 +8,14 @@
       "id": "dataset-alias",
       "label": "Dataset alias",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Training dataset"
     },
     {
       "id": "method",
       "label": "Method",
-      "type": "text"
+      "type": "text",
+      "placeholder": "e.g. Local backup"
     },
     {
       "id": "outcome",
@@ -29,7 +31,8 @@
     {
       "id": "recovery-time",
       "label": "Recovery time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     }
   ],
   "report": [

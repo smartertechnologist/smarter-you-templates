@@ -8,23 +8,28 @@
       "id": "product",
       "label": "Product",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Oak shelving"
     },
     {
       "id": "batch-reference",
       "label": "Batch reference",
-      "type": "text"
+      "type": "text",
+      "placeholder": "e.g. Batch 07"
     },
     {
       "id": "finished-units",
       "label": "Finished units",
       "type": "number",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. 12",
+      "icon": "quantity"
     },
     {
       "id": "production-time",
       "label": "Production time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     }
   ],
   "report": [

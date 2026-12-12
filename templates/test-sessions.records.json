@@ -8,18 +8,21 @@
       "id": "test-objective",
       "label": "Test objective",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Check edits after reopening"
     },
     {
       "id": "product-area",
       "label": "Product area",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Offline editing"
     },
     {
       "id": "test-time",
       "label": "Test time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     },
     {
       "id": "observations",

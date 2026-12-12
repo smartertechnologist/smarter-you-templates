@@ -8,7 +8,9 @@
       "id": "account-label",
       "label": "Account label",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Operating account",
+      "icon": "currency"
     },
     {
       "id": "outcome",
@@ -24,7 +26,8 @@
     {
       "id": "time-spent",
       "label": "Time spent",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     },
     {
       "id": "notes",

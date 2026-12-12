@@ -8,13 +8,16 @@
       "id": "dish",
       "label": "Dish",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Sourdough loaf",
+      "icon": "cooking"
     },
     {
       "id": "variation",
       "label": "Variation",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Longer cold proof"
     },
     {
       "id": "result",

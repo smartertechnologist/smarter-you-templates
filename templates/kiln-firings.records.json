@@ -8,23 +8,29 @@
       "id": "firing-program",
       "label": "Firing program",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Stoneware glaze firing"
     },
     {
       "id": "clay-body",
       "label": "Clay body",
-      "type": "text"
+      "type": "text",
+      "placeholder": "e.g. White stoneware",
+      "icon": "science"
     },
     {
       "id": "pieces-fired",
       "label": "Pieces fired",
       "type": "number",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. 18",
+      "icon": "quantity"
     },
     {
       "id": "firing-time",
       "label": "Firing time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     },
     {
       "id": "result",

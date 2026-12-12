@@ -4,13 +4,49 @@
   "name": "Clinic Operations",
   "titleField": "task",
   "fields": [
-    { "id": "task", "label": "Administrative task", "type": "text", "required": true },
-    { "id": "area", "label": "Area", "type": "choice", "choices": ["Supplies", "Equipment", "Training", "Facilities", "Administration"], "required": true },
-    { "id": "time", "label": "Time spent", "type": "duration" }
+    {
+      "id": "task",
+      "label": "Administrative task",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Restock the supply cabinet",
+      "icon": "health"
+    },
+    {
+      "id": "area",
+      "label": "Area",
+      "type": "choice",
+      "choices": [
+        "Supplies",
+        "Equipment",
+        "Training",
+        "Facilities",
+        "Administration"
+      ],
+      "required": true,
+      "icon": "category"
+    },
+    {
+      "id": "time",
+      "label": "Time spent",
+      "type": "duration",
+      "icon": "duration"
+    }
   ],
   "report": [
-    { "label": "Tasks logged", "calculation": "count" },
-    { "label": "Areas covered", "calculation": "distinct", "field": "area" },
-    { "label": "Time logged", "calculation": "sum", "field": "time" }
+    {
+      "label": "Tasks logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Areas covered",
+      "calculation": "distinct",
+      "field": "area"
+    },
+    {
+      "label": "Time logged",
+      "calculation": "sum",
+      "field": "time"
+    }
   ]
 }

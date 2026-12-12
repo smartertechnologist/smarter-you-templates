@@ -52,6 +52,10 @@ Reports use each entry's built-in date. Counts include all entries in the select
 
 Build a collection in Records and use **Export template**. Put the exported JSON under `templates/` and add its name, author, version, and relative path to [manifest.json](manifest.json). Preview and import the file in the app before submitting it. Submit the definition only.
 
+Text and number fields may include an optional `placeholder`, for example `"placeholder": "e.g. 24"`. The hint is shown while the field is empty. It is never saved as the answer and does not satisfy a required field.
+
 Catalog entries can also include a short `summary` and a relative `cover` path to a JPEG, PNG or WebP image. The starter artwork is original AI-generated photography.
+
+Fields can override their type icon with a stable name, for example `"icon": "book"`, `"icon": "location"`, or `"icon": "currency"`. To see the available symbols, edit a field and open its icon picker. Omit the key to use the field type’s default icon.
 
 Community templates opens this repository's catalog on Android. While the repository is private, download an individual file while signed in to import it manually. A development build can preview an authenticated snapshot on the test device.

@@ -8,7 +8,8 @@
       "id": "activity",
       "label": "Activity",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Workshop on team handovers"
     },
     {
       "id": "format",
@@ -19,17 +20,20 @@
         "Workshop",
         "Independent study",
         "Conference"
-      ]
+      ],
+      "icon": "category"
     },
     {
       "id": "learning-time",
       "label": "Learning time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     },
     {
       "id": "credits-earned",
       "label": "Credits earned",
-      "type": "number"
+      "type": "number",
+      "icon": "quantity"
     }
   ],
   "report": [

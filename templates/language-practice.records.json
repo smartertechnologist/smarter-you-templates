@@ -8,13 +8,15 @@
       "id": "activity",
       "label": "Activity",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. News podcast"
     },
     {
       "id": "language",
       "label": "Language",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Spanish"
     },
     {
       "id": "skill",
@@ -31,7 +33,8 @@
       "id": "practice-time",
       "label": "Practice time",
       "type": "duration",
-      "required": true
+      "required": true,
+      "icon": "duration"
     }
   ],
   "report": [

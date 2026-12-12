@@ -8,23 +8,28 @@
       "id": "appliance",
       "label": "Appliance",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Washing machine",
+      "icon": "tools"
     },
     {
       "id": "service-performed",
       "label": "Service performed",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Replaced inlet hose"
     },
     {
       "id": "parts-cost",
       "label": "Parts cost (one currency)",
-      "type": "number"
+      "type": "number",
+      "icon": "currency"
     },
     {
       "id": "labour-cost",
       "label": "Labour cost (same currency)",
-      "type": "number"
+      "type": "number",
+      "icon": "currency"
     },
     {
       "id": "next-service-date",

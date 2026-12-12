@@ -8,19 +8,24 @@
       "id": "invoice-reference",
       "label": "Invoice reference",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. INV-1042"
     },
     {
       "id": "client",
       "label": "Client",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Example Studio",
+      "icon": "person"
     },
     {
       "id": "invoice-amount",
       "label": "Invoice amount (one currency)",
       "type": "number",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. 240",
+      "icon": "currency"
     },
     {
       "id": "payment-due",

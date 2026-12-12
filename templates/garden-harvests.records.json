@@ -8,18 +8,22 @@
       "id": "crop",
       "label": "Crop",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Cherry tomatoes",
+      "icon": "garden"
     },
     {
       "id": "harvest-weight",
       "label": "Harvest weight (kg)",
       "type": "number",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. 2.5"
     },
     {
       "id": "bed-or-plot",
       "label": "Bed or plot",
-      "type": "text"
+      "type": "text",
+      "icon": "location"
     },
     {
       "id": "notes",

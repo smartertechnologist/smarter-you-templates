@@ -8,13 +8,16 @@
       "id": "observation",
       "label": "Observation",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. New leaves on the east plot"
     },
     {
       "id": "site",
       "label": "Site",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. East plot",
+      "icon": "location"
     },
     {
       "id": "conditions",

@@ -8,18 +8,23 @@
       "id": "lesson",
       "label": "Lesson",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Fractions with paper strips",
+      "icon": "school"
     },
     {
       "id": "class-or-group",
       "label": "Class or group",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Tuesday group",
+      "icon": "group"
     },
     {
       "id": "teaching-time",
       "label": "Teaching time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     },
     {
       "id": "reflection",

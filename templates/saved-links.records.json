@@ -4,12 +4,44 @@
   "name": "Saved Links",
   "titleField": "title",
   "fields": [
-    { "id": "title", "label": "Resource title", "type": "text", "required": true },
-    { "id": "url", "label": "Link", "type": "text", "required": true },
-    { "id": "category", "label": "Category", "type": "choice", "choices": ["Reading", "Learning", "Reference", "Tools", "Other"] }
+    {
+      "id": "title",
+      "label": "Resource title",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Typography reference"
+    },
+    {
+      "id": "url",
+      "label": "Link",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. https://example.org/type",
+      "icon": "link"
+    },
+    {
+      "id": "category",
+      "label": "Category",
+      "type": "choice",
+      "choices": [
+        "Reading",
+        "Learning",
+        "Reference",
+        "Tools",
+        "Other"
+      ],
+      "icon": "category"
+    }
   ],
   "report": [
-    { "label": "Links logged", "calculation": "count" },
-    { "label": "Categories used", "calculation": "distinct", "field": "category" }
+    {
+      "label": "Links logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Categories used",
+      "calculation": "distinct",
+      "field": "category"
+    }
   ]
 }

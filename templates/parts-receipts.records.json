@@ -8,24 +8,30 @@
       "id": "part-code",
       "label": "Part code",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. BR-014"
     },
     {
       "id": "units-accepted",
       "label": "Units accepted",
       "type": "number",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. 36",
+      "icon": "quantity"
     },
     {
       "id": "units-rejected",
       "label": "Units rejected",
       "type": "number",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. 2",
+      "icon": "quantity"
     },
     {
       "id": "storage-zone",
       "label": "Storage zone",
-      "type": "text"
+      "type": "text",
+      "icon": "location"
     }
   ],
   "report": [

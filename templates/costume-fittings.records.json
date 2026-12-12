@@ -8,12 +8,15 @@
       "id": "costume",
       "label": "Costume",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Lead dancer jacket",
+      "icon": "art"
     },
     {
       "id": "production",
       "label": "Production",
-      "type": "text"
+      "type": "text",
+      "placeholder": "e.g. Spring showcase"
     },
     {
       "id": "adjustment",
@@ -23,7 +26,8 @@
     {
       "id": "fitting-time",
       "label": "Fitting time",
-      "type": "duration"
+      "type": "duration",
+      "icon": "duration"
     }
   ],
   "report": [

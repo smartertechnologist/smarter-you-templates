@@ -8,19 +8,24 @@
       "id": "topic",
       "label": "Topic",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Fractions",
+      "icon": "school"
     },
     {
       "id": "learner-alias",
       "label": "Learner alias",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Learner A",
+      "icon": "person"
     },
     {
       "id": "teaching-time",
       "label": "Teaching time",
       "type": "duration",
-      "required": true
+      "required": true,
+      "icon": "duration"
     },
     {
       "id": "next-lesson",

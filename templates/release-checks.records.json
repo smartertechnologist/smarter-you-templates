@@ -4,13 +4,46 @@
   "name": "Release Checks",
   "titleField": "check",
   "fields": [
-    { "id": "check", "label": "Check", "type": "text", "required": true },
-    { "id": "release", "label": "Release", "type": "text", "required": true },
-    { "id": "result", "label": "Result", "type": "choice", "choices": ["Passed", "Failed", "Blocked"], "required": true },
-    { "id": "details", "label": "Details", "type": "text" }
+    {
+      "id": "check",
+      "label": "Check",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Offline search"
+    },
+    {
+      "id": "release",
+      "label": "Release",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. December update"
+    },
+    {
+      "id": "result",
+      "label": "Result",
+      "type": "choice",
+      "choices": [
+        "Passed",
+        "Failed",
+        "Blocked"
+      ],
+      "required": true
+    },
+    {
+      "id": "details",
+      "label": "Details",
+      "type": "text"
+    }
   ],
   "report": [
-    { "label": "Checks logged", "calculation": "count" },
-    { "label": "Releases covered", "calculation": "distinct", "field": "release" }
+    {
+      "label": "Checks logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Releases covered",
+      "calculation": "distinct",
+      "field": "release"
+    }
   ]
 }

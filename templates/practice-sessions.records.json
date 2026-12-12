@@ -8,18 +8,21 @@
       "id": "skill",
       "label": "Skill",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Piano"
     },
     {
       "id": "exercise",
       "label": "Exercise",
-      "type": "text"
+      "type": "text",
+      "placeholder": "e.g. Left-hand arpeggios"
     },
     {
       "id": "practice-time",
       "label": "Practice time",
       "type": "duration",
-      "required": true
+      "required": true,
+      "icon": "duration"
     },
     {
       "id": "observation",

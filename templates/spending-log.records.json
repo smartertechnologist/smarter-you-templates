@@ -4,12 +4,46 @@
   "name": "Spending Log",
   "titleField": "purchase",
   "fields": [
-    { "id": "purchase", "label": "Purchase", "type": "text", "required": true },
-    { "id": "amount", "label": "Amount (one currency)", "type": "number", "required": true },
-    { "id": "category", "label": "Category", "type": "choice", "choices": ["Food", "Transport", "Home", "Health", "Entertainment", "Other"] }
+    {
+      "id": "purchase",
+      "label": "Purchase",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Train fare",
+      "icon": "currency"
+    },
+    {
+      "id": "amount",
+      "label": "Amount (one currency)",
+      "type": "number",
+      "required": true,
+      "placeholder": "e.g. 18.50",
+      "icon": "currency"
+    },
+    {
+      "id": "category",
+      "label": "Category",
+      "type": "choice",
+      "choices": [
+        "Food",
+        "Transport",
+        "Home",
+        "Health",
+        "Entertainment",
+        "Other"
+      ],
+      "icon": "category"
+    }
   ],
   "report": [
-    { "label": "Expenses logged", "calculation": "count" },
-    { "label": "Total logged spending", "calculation": "sum", "field": "amount" }
+    {
+      "label": "Expenses logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Total logged spending",
+      "calculation": "sum",
+      "field": "amount"
+    }
   ]
 }

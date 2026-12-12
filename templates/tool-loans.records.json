@@ -8,13 +8,17 @@
       "id": "tool",
       "label": "Tool",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Cordless drill",
+      "icon": "tools"
     },
     {
       "id": "borrower-label",
       "label": "Borrower label",
       "type": "text",
-      "required": true
+      "required": true,
+      "placeholder": "e.g. Workshop team",
+      "icon": "person"
     },
     {
       "id": "return-due",
