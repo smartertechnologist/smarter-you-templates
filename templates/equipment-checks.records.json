@@ -1,0 +1,16 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Equipment Checks",
+  "titleField": "equipment",
+  "fields": [
+    { "id": "equipment", "label": "Equipment", "type": "text", "required": true },
+    { "id": "check", "label": "Check type", "type": "choice", "choices": ["Routine inspection", "Function check", "Post-service check", "Other"], "required": true },
+    { "id": "result", "label": "Result", "type": "choice", "choices": ["Pass", "Needs attention", "Incomplete"], "required": true },
+    { "id": "next-check", "label": "Next check date", "type": "date" }
+  ],
+  "report": [
+    { "label": "Checks logged", "calculation": "count" },
+    { "label": "Equipment checked", "calculation": "distinct", "field": "equipment" }
+  ]
+}

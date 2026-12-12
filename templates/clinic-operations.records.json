@@ -1,0 +1,16 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Clinic Operations",
+  "titleField": "task",
+  "fields": [
+    { "id": "task", "label": "Administrative task", "type": "text", "required": true },
+    { "id": "area", "label": "Area", "type": "choice", "choices": ["Supplies", "Equipment", "Training", "Facilities", "Administration"], "required": true },
+    { "id": "time", "label": "Time spent", "type": "duration" }
+  ],
+  "report": [
+    { "label": "Tasks logged", "calculation": "count" },
+    { "label": "Areas covered", "calculation": "distinct", "field": "area" },
+    { "label": "Time logged", "calculation": "sum", "field": "time" }
+  ]
+}

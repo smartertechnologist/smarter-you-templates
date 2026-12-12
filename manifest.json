@@ -1,0 +1,16 @@
+{
+  "format": "smarter-you-records-catalog",
+  "version": 1,
+  "templates": [
+    { "name": "Client Work Log", "author": "smarter", "version": "1.0.0", "path": "templates/client-work-log.records.json" },
+    { "name": "Clinic Operations", "author": "smarter", "version": "1.0.0", "path": "templates/clinic-operations.records.json" },
+    { "name": "Equipment Checks", "author": "smarter", "version": "1.0.0", "path": "templates/equipment-checks.records.json" },
+    { "name": "Event Setup Log", "author": "smarter", "version": "1.0.0", "path": "templates/event-setup-log.records.json" },
+    { "name": "Project Decisions", "author": "smarter", "version": "1.0.0", "path": "templates/project-decisions.records.json" },
+    { "name": "Reading Sessions", "author": "smarter", "version": "1.0.0", "path": "templates/reading-sessions.records.json" },
+    { "name": "Release Checks", "author": "smarter", "version": "1.0.0", "path": "templates/release-checks.records.json" },
+    { "name": "Saved Links", "author": "smarter", "version": "1.0.0", "path": "templates/saved-links.records.json" },
+    { "name": "Spending Log", "author": "smarter", "version": "1.0.0", "path": "templates/spending-log.records.json" },
+    { "name": "Volunteer Shifts", "author": "smarter", "version": "1.0.0", "path": "templates/volunteer-shifts.records.json" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Event Setup Log",
+  "titleField": "activity",
+  "fields": [
+    { "id": "activity", "label": "Setup activity", "type": "text", "required": true },
+    { "id": "event", "label": "Event", "type": "text", "required": true },
+    { "id": "area", "label": "Area", "type": "choice", "choices": ["Venue", "Registration", "Equipment", "Materials", "Other"] },
+    { "id": "time", "label": "Setup time", "type": "duration" }
+  ],
+  "report": [
+    { "label": "Setup entries", "calculation": "count" },
+    { "label": "Events logged", "calculation": "distinct", "field": "event" },
+    { "label": "Setup time logged", "calculation": "sum", "field": "time" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Client Work Log",
+  "titleField": "work-item",
+  "fields": [
+    { "id": "work-item", "label": "Work item", "type": "text", "required": true },
+    { "id": "client", "label": "Client", "type": "text", "required": true },
+    { "id": "time", "label": "Time spent", "type": "duration", "required": true },
+    { "id": "billing", "label": "Billing", "type": "choice", "choices": ["Billable", "Non-billable"] }
+  ],
+  "report": [
+    { "label": "Work sessions", "calculation": "count" },
+    { "label": "Clients logged", "calculation": "distinct", "field": "client" },
+    { "label": "Total time logged", "calculation": "sum", "field": "time" }
+  ]
+}

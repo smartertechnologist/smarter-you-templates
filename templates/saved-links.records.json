@@ -1,0 +1,15 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Saved Links",
+  "titleField": "title",
+  "fields": [
+    { "id": "title", "label": "Resource title", "type": "text", "required": true },
+    { "id": "url", "label": "Link", "type": "text", "required": true },
+    { "id": "category", "label": "Category", "type": "choice", "choices": ["Reading", "Learning", "Reference", "Tools", "Other"] }
+  ],
+  "report": [
+    { "label": "Links logged", "calculation": "count" },
+    { "label": "Categories used", "calculation": "distinct", "field": "category" }
+  ]
+}

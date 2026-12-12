@@ -1,0 +1,17 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Reading Sessions",
+  "titleField": "title",
+  "fields": [
+    { "id": "title", "label": "Title", "type": "text", "required": true },
+    { "id": "pages", "label": "Pages read this session", "type": "number" },
+    { "id": "time", "label": "Reading time", "type": "duration" }
+  ],
+  "report": [
+    { "label": "Reading sessions", "calculation": "count" },
+    { "label": "Titles logged", "calculation": "distinct", "field": "title" },
+    { "label": "Pages read", "calculation": "sum", "field": "pages" },
+    { "label": "Reading time logged", "calculation": "sum", "field": "time" }
+  ]
+}

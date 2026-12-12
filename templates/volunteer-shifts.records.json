@@ -1,0 +1,17 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Volunteer Shifts",
+  "titleField": "program",
+  "fields": [
+    { "id": "program", "label": "Program", "type": "text", "required": true },
+    { "id": "role", "label": "Role", "type": "choice", "choices": ["Setup", "Distribution", "Check-in", "Cleanup", "Other"] },
+    { "id": "time", "label": "Time served", "type": "duration" },
+    { "id": "notes", "label": "Shift notes", "type": "text" }
+  ],
+  "report": [
+    { "label": "Shifts logged", "calculation": "count" },
+    { "label": "Programs logged", "calculation": "distinct", "field": "program" },
+    { "label": "Volunteer time logged", "calculation": "sum", "field": "time" }
+  ]
+}

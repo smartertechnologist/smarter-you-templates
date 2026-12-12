@@ -1,0 +1,16 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Release Checks",
+  "titleField": "check",
+  "fields": [
+    { "id": "check", "label": "Check", "type": "text", "required": true },
+    { "id": "release", "label": "Release", "type": "text", "required": true },
+    { "id": "result", "label": "Result", "type": "choice", "choices": ["Passed", "Failed", "Blocked"], "required": true },
+    { "id": "details", "label": "Details", "type": "text" }
+  ],
+  "report": [
+    { "label": "Checks logged", "calculation": "count" },
+    { "label": "Releases covered", "calculation": "distinct", "field": "release" }
+  ]
+}

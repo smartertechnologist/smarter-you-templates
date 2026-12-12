@@ -1,0 +1,16 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Project Decisions",
+  "titleField": "decision",
+  "fields": [
+    { "id": "decision", "label": "Decision", "type": "text", "required": true },
+    { "id": "project", "label": "Project", "type": "text", "required": true },
+    { "id": "status", "label": "Status", "type": "choice", "choices": ["Proposed", "Accepted", "Superseded"] },
+    { "id": "rationale", "label": "Rationale", "type": "text" }
+  ],
+  "report": [
+    { "label": "Decisions logged", "calculation": "count" },
+    { "label": "Projects covered", "calculation": "distinct", "field": "project" }
+  ]
+}
