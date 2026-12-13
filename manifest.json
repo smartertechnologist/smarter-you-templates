@@ -4,7 +4,7 @@
   "templates": [
     {
       "name": "Accessibility Audits",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/accessibility-audits.records.json",
       "summary": "One audit session for an interface",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Account Reconciliations",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/account-reconciliations.records.json",
       "summary": "One reconciliation session and its outcome",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Appliance Service",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/appliance-service.records.json",
       "summary": "One service visit with costs in a single currency",
@@ -28,7 +28,7 @@
     },
     {
       "name": "Client Deliveries",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/client-deliveries.records.json",
       "summary": "One delivery to a client, with its link and approval status",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Client Work Log",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/client-work-log.records.json",
       "summary": "One work session with a client and the time spent",
@@ -44,7 +44,7 @@
     },
     {
       "name": "Clinic Operations",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/clinic-operations.records.json",
       "summary": "One administrative task, such as supplies, equipment, or training",
@@ -52,7 +52,7 @@
     },
     {
       "name": "Code Reviews",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/code-reviews.records.json",
       "summary": "One code review, with its outcome and time spent",
@@ -60,7 +60,7 @@
     },
     {
       "name": "Costume Fittings",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/costume-fittings.records.json",
       "summary": "One costume fitting and its adjustments",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Design Critiques",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/design-critiques.records.json",
       "summary": "One critique of a design artifact",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Equipment Checks",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/equipment-checks.records.json",
       "summary": "One routine lab or workshop equipment check",
@@ -84,7 +84,7 @@
     },
     {
       "name": "Event Setup Log",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/event-setup-log.records.json",
       "summary": "One event preparation activity",
@@ -92,7 +92,7 @@
     },
     {
       "name": "Field Observations",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/field-observations.records.json",
       "summary": "One observation made during a field visit",
@@ -100,7 +100,7 @@
     },
     {
       "name": "Garden Harvests",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/garden-harvests.records.json",
       "summary": "One crop weighed at harvest",
@@ -108,7 +108,7 @@
     },
     {
       "name": "Grant Applications",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/grant-applications.records.json",
       "summary": "One submitted funding application in a single currency",
@@ -116,7 +116,7 @@
     },
     {
       "name": "Home Inventory",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/home-inventory.records.json",
       "summary": "One item, its location, warranty and paperwork",
@@ -124,7 +124,7 @@
     },
     {
       "name": "Invoice Register",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/invoice-register.records.json",
       "summary": "One issued invoice in a single currency",
@@ -132,7 +132,7 @@
     },
     {
       "name": "Job Applications",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/job-applications.records.json",
       "summary": "One application and its current stage",
@@ -140,7 +140,7 @@
     },
     {
       "name": "Kiln Firings",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/kiln-firings.records.json",
       "summary": "One firing of a kiln load",
@@ -148,7 +148,7 @@
     },
     {
       "name": "Language Practice",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/language-practice.records.json",
       "summary": "One language practice activity",
@@ -156,7 +156,7 @@
     },
     {
       "name": "Lesson Delivery",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/lesson-delivery.records.json",
       "summary": "One lesson taught to a class or group",
@@ -164,7 +164,7 @@
     },
     {
       "name": "Museum Visits",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/museum-visits.records.json",
       "summary": "One visit and a highlight worth remembering",
@@ -172,7 +172,7 @@
     },
     {
       "name": "Parts Receipts",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/parts-receipts.records.json",
       "summary": "One received part line with accepted and rejected units",
@@ -180,7 +180,7 @@
     },
     {
       "name": "Pet Care",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/pet-care.records.json",
       "summary": "One walk, grooming visit or other care activity",
@@ -188,7 +188,7 @@
     },
     {
       "name": "Photo Shoots",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/photo-shoots.records.json",
       "summary": "One photography session",
@@ -196,7 +196,7 @@
     },
     {
       "name": "Places to Visit",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/places-to-visit.records.json",
       "summary": "One place to visit, with a map link and a tip",
@@ -204,7 +204,7 @@
     },
     {
       "name": "Podcast Queue",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/podcast-queue.records.json",
       "summary": "One episode, with a link and a place to resume",
@@ -212,7 +212,7 @@
     },
     {
       "name": "Practice Sessions",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/practice-sessions.records.json",
       "summary": "One focused practice session for a skill",
@@ -220,7 +220,7 @@
     },
     {
       "name": "Professional Learning",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/professional-learning.records.json",
       "summary": "One completed learning activity",
@@ -228,7 +228,7 @@
     },
     {
       "name": "Project Decisions",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/project-decisions.records.json",
       "summary": "One design or engineering decision, with a rationale",
@@ -236,7 +236,7 @@
     },
     {
       "name": "Reading List",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/reading-list.records.json",
       "summary": "One article, its link and reading status",
@@ -244,7 +244,7 @@
     },
     {
       "name": "Reading Sessions",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/reading-sessions.records.json",
       "summary": "One reading session, with pages read during that session",
@@ -252,7 +252,7 @@
     },
     {
       "name": "Recipe Trials",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/recipe-trials.records.json",
       "summary": "One trial of a dish and the changes to try next",
@@ -260,7 +260,7 @@
     },
     {
       "name": "Release Checks",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/release-checks.records.json",
       "summary": "One software verification run, with its result",
@@ -268,7 +268,7 @@
     },
     {
       "name": "Repair Jobs",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/repair-jobs.records.json",
       "summary": "One repair job or service visit",
@@ -276,7 +276,7 @@
     },
     {
       "name": "Restore Drills",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/restore-drills.records.json",
       "summary": "One recovery exercise on a test dataset",
@@ -284,7 +284,7 @@
     },
     {
       "name": "Saved Links",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/saved-links.records.json",
       "summary": "One resource worth revisiting",
@@ -292,7 +292,7 @@
     },
     {
       "name": "Spending Log",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/spending-log.records.json",
       "summary": "One expense, using the same currency throughout the collection",
@@ -300,7 +300,7 @@
     },
     {
       "name": "Study Sessions",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/study-sessions.records.json",
       "summary": "One study session and what to revise next",
@@ -308,7 +308,7 @@
     },
     {
       "name": "Subscription Payments",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/subscription-payments.records.json",
       "summary": "One charge and its next renewal date, in a single currency",
@@ -316,7 +316,7 @@
     },
     {
       "name": "Teaching Labs",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/teaching-labs.records.json",
       "summary": "One practical class with an attendance count",
@@ -324,7 +324,7 @@
     },
     {
       "name": "Test Sessions",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/test-sessions.records.json",
       "summary": "One exploratory software testing session",
@@ -332,7 +332,7 @@
     },
     {
       "name": "Tool Loans",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/tool-loans.records.json",
       "summary": "One tool lent to a borrower",
@@ -340,7 +340,7 @@
     },
     {
       "name": "Training Runs",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/training-runs.records.json",
       "summary": "One completed run",
@@ -348,7 +348,7 @@
     },
     {
       "name": "Travel Expenses",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/travel-expenses.records.json",
       "summary": "One trip expense and receipt, using a single currency",
@@ -356,7 +356,7 @@
     },
     {
       "name": "Tutoring Sessions",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/tutoring-sessions.records.json",
       "summary": "One tutoring session and the topic to revisit",
@@ -364,7 +364,7 @@
     },
     {
       "name": "Vehicle Mileage",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/vehicle-mileage.records.json",
       "summary": "One completed journey",
@@ -372,7 +372,7 @@
     },
     {
       "name": "Volunteer Shifts",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/volunteer-shifts.records.json",
       "summary": "One shift for a program or organization",
@@ -380,7 +380,7 @@
     },
     {
       "name": "Watchlist",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/watchlist.records.json",
       "summary": "One film or series, with a link and a rating",
@@ -388,7 +388,7 @@
     },
     {
       "name": "Wish List",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.0.0",
       "path": "templates/wish-list.records.json",
       "summary": "One item to save, with a shop, price and link",
@@ -396,7 +396,7 @@
     },
     {
       "name": "Workshop Production",
-      "author": "smarter",
+      "author": "smartertechnologist",
       "version": "1.2.0",
       "path": "templates/workshop-production.records.json",
       "summary": "One completed batch of finished goods",
