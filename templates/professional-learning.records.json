@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Professional Learning",
   "titleField": "activity",
+  "icon": "school",
+  "subtitleField": "format",
+  "trailingField": "learning-time",
+  "showDividers": false,
   "fields": [
     {
       "id": "activity",
@@ -34,6 +38,11 @@
       "label": "Credits earned",
       "type": "number",
       "icon": "quantity"
+    },
+    {
+      "id": "certificate",
+      "label": "Certificate",
+      "type": "attachment"
     }
   ],
   "report": [

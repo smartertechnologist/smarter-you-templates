@@ -3,6 +3,9 @@
   "version": 1,
   "name": "Design Critiques",
   "titleField": "design-artifact",
+  "icon": "art",
+  "subtitleField": "project",
+  "showDividers": false,
   "fields": [
     {
       "id": "design-artifact",
@@ -30,6 +33,11 @@
       "id": "next-step",
       "label": "Next step",
       "type": "text"
+    },
+    {
+      "id": "mockups",
+      "label": "Mockups",
+      "type": "attachment"
     }
   ],
   "report": [

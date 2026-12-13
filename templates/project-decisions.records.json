@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Project Decisions",
   "titleField": "decision",
+  "icon": "meeting",
+  "subtitleField": "project",
+  "trailingField": "status",
+  "showDividers": false,
   "fields": [
     {
       "id": "decision",
@@ -33,6 +37,11 @@
       "id": "rationale",
       "label": "Rationale",
       "type": "text"
+    },
+    {
+      "id": "references",
+      "label": "Reference files",
+      "type": "attachment"
     }
   ],
   "report": [

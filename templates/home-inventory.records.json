@@ -1,0 +1,56 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Home Inventory",
+  "icon": "home",
+  "titleField": "item",
+  "subtitleField": "room",
+  "trailingField": "warranty",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "item",
+      "label": "Item",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Countertop oven",
+      "icon": "home"
+    },
+    {
+      "id": "room",
+      "label": "Room",
+      "type": "text",
+      "placeholder": "e.g. Kitchen",
+      "icon": "location"
+    },
+    {
+      "id": "model",
+      "label": "Model",
+      "type": "text",
+      "placeholder": "e.g. Compact 22L",
+      "icon": "text"
+    },
+    {
+      "id": "warranty",
+      "label": "Warranty ends",
+      "type": "date",
+      "icon": "date"
+    },
+    {
+      "id": "paperwork",
+      "label": "Receipts and manuals",
+      "type": "attachment"
+    }
+  ],
+  "report": [
+    {
+      "label": "Items logged",
+      "calculation": "count"
+    },
+    {
+      "label": "Rooms",
+      "calculation": "distinct",
+      "field": "room"
+    }
+  ]
+}

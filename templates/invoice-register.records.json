@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Invoice Register",
   "titleField": "invoice-reference",
+  "icon": "work",
+  "subtitleField": "client",
+  "trailingField": "invoice-amount",
+  "showDividers": false,
   "fields": [
     {
       "id": "invoice-reference",
@@ -31,6 +35,11 @@
       "id": "payment-due",
       "label": "Payment due",
       "type": "date"
+    },
+    {
+      "id": "invoice",
+      "label": "Invoice file",
+      "type": "attachment"
     }
   ],
   "report": [

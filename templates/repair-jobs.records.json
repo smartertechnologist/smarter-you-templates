@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Repair Jobs",
   "titleField": "job",
+  "icon": "tools",
+  "subtitleField": "asset",
+  "trailingField": "labour-time",
+  "showDividers": false,
   "fields": [
     {
       "id": "job",
@@ -35,6 +39,11 @@
         "Part ordered",
         "Further work needed"
       ]
+    },
+    {
+      "id": "job-sheet",
+      "label": "Job sheet",
+      "type": "attachment"
     }
   ],
   "report": [

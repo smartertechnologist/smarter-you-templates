@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Appliance Service",
   "titleField": "appliance",
+  "icon": "home",
+  "subtitleField": "service-performed",
+  "trailingField": "next-service-date",
+  "showDividers": false,
   "fields": [
     {
       "id": "appliance",
@@ -35,6 +39,11 @@
       "id": "next-service-date",
       "label": "Next service date",
       "type": "date"
+    },
+    {
+      "id": "receipt",
+      "label": "Service receipt",
+      "type": "attachment"
     }
   ],
   "report": [

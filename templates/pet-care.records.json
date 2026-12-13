@@ -1,0 +1,57 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Pet Care",
+  "icon": "home",
+  "titleField": "activity",
+  "subtitleField": "pet",
+  "trailingField": "elapsed",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "activity",
+      "label": "Activity",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Evening walk",
+      "icon": "fitness"
+    },
+    {
+      "id": "pet",
+      "label": "Pet name",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Milo",
+      "icon": "home"
+    },
+    {
+      "id": "elapsed",
+      "label": "Time spent",
+      "type": "duration",
+      "icon": "duration"
+    },
+    {
+      "id": "notes",
+      "label": "Notes",
+      "type": "text",
+      "placeholder": "e.g. Took the shorter path by the lake",
+      "icon": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Care activities",
+      "calculation": "count"
+    },
+    {
+      "label": "Pets",
+      "calculation": "distinct",
+      "field": "pet"
+    },
+    {
+      "label": "Time spent",
+      "calculation": "sum",
+      "field": "elapsed"
+    }
+  ]
+}

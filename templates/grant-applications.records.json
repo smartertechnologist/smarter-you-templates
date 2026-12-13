@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Grant Applications",
   "titleField": "opportunity",
+  "icon": "school",
+  "subtitleField": "funder",
+  "trailingField": "amount-requested",
+  "showDividers": false,
   "fields": [
     {
       "id": "opportunity",
@@ -31,6 +35,11 @@
       "id": "expected-decision",
       "label": "Expected decision",
       "type": "date"
+    },
+    {
+      "id": "proposal",
+      "label": "Submitted proposal",
+      "type": "attachment"
     }
   ],
   "report": [

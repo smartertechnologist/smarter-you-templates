@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Museum Visits",
   "titleField": "venue",
+  "icon": "art",
+  "subtitleField": "exhibition",
+  "trailingField": "visit-time",
+  "showDividers": false,
   "fields": [
     {
       "id": "venue",

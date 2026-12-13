@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Equipment Checks",
   "titleField": "equipment",
+  "icon": "tools",
+  "subtitleField": "check",
+  "trailingField": "result",
+  "showDividers": false,
   "fields": [
     {
       "id": "equipment",
@@ -39,6 +43,11 @@
       "id": "next-check",
       "label": "Next check date",
       "type": "date"
+    },
+    {
+      "id": "checklist",
+      "label": "Checklist",
+      "type": "attachment"
     }
   ],
   "report": [

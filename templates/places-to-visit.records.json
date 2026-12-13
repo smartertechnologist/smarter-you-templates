@@ -1,0 +1,63 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Places to Visit",
+  "icon": "travel",
+  "titleField": "place",
+  "subtitleField": "area",
+  "trailingField": "status",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "place",
+      "label": "Place",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Riverside sculpture park",
+      "icon": "location"
+    },
+    {
+      "id": "area",
+      "label": "City or area",
+      "type": "text",
+      "placeholder": "e.g. North quay",
+      "icon": "home"
+    },
+    {
+      "id": "status",
+      "label": "Status",
+      "type": "choice",
+      "choices": [
+        "Saved",
+        "Visited",
+        "Visit again"
+      ],
+      "icon": "category"
+    },
+    {
+      "id": "map",
+      "label": "Map link",
+      "type": "text",
+      "placeholder": "https://…",
+      "icon": "link"
+    },
+    {
+      "id": "tip",
+      "label": "Tip",
+      "type": "text",
+      "placeholder": "e.g. The east gate opens early on Saturdays",
+      "icon": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Places saved",
+      "calculation": "count"
+    },
+    {
+      "label": "Areas",
+      "calculation": "distinct",
+      "field": "area"
+    }
+  ]
+}

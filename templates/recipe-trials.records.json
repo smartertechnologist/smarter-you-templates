@@ -3,6 +3,9 @@
   "version": 1,
   "name": "Recipe Trials",
   "titleField": "dish",
+  "icon": "cooking",
+  "subtitleField": "variation",
+  "showDividers": false,
   "fields": [
     {
       "id": "dish",

@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Training Runs",
   "titleField": "run-name",
+  "icon": "fitness",
+  "subtitleField": "terrain",
+  "trailingField": "running-time",
+  "showDividers": false,
   "fields": [
     {
       "id": "run-name",

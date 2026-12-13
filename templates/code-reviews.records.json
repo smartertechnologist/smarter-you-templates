@@ -1,0 +1,75 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Code Reviews",
+  "icon": "tools",
+  "titleField": "change",
+  "subtitleField": "project",
+  "trailingField": "outcome",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "change",
+      "label": "Change",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Keep saved filters after restart",
+      "icon": "tools"
+    },
+    {
+      "id": "project",
+      "label": "Project",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Android catalogue",
+      "icon": "work"
+    },
+    {
+      "id": "url",
+      "label": "Review link",
+      "type": "text",
+      "placeholder": "https://…",
+      "icon": "link"
+    },
+    {
+      "id": "outcome",
+      "label": "Outcome",
+      "type": "choice",
+      "choices": [
+        "Commented",
+        "Changes requested",
+        "Approved"
+      ],
+      "icon": "category"
+    },
+    {
+      "id": "elapsed",
+      "label": "Review time",
+      "type": "duration",
+      "icon": "duration"
+    },
+    {
+      "id": "follow-up",
+      "label": "Follow-up",
+      "type": "text",
+      "placeholder": "e.g. Check the migration on an older phone",
+      "icon": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Reviews",
+      "calculation": "count"
+    },
+    {
+      "label": "Projects",
+      "calculation": "distinct",
+      "field": "project"
+    },
+    {
+      "label": "Time reviewing",
+      "calculation": "sum",
+      "field": "elapsed"
+    }
+  ]
+}

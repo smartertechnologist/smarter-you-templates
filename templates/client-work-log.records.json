@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Client Work Log",
   "titleField": "work-item",
+  "icon": "work",
+  "subtitleField": "client",
+  "trailingField": "time",
+  "showDividers": false,
   "fields": [
     {
       "id": "work-item",

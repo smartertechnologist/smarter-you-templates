@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Spending Log",
   "titleField": "purchase",
+  "icon": "work",
+  "subtitleField": "category",
+  "trailingField": "amount",
+  "showDividers": false,
   "fields": [
     {
       "id": "purchase",
@@ -33,6 +37,11 @@
         "Other"
       ],
       "icon": "category"
+    },
+    {
+      "id": "receipt",
+      "label": "Receipts",
+      "type": "attachment"
     }
   ],
   "report": [

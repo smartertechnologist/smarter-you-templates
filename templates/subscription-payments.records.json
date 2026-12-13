@@ -1,0 +1,62 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Subscription Payments",
+  "icon": "work",
+  "titleField": "service",
+  "subtitleField": "plan",
+  "trailingField": "paid",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "service",
+      "label": "Service",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Photo storage",
+      "icon": "work"
+    },
+    {
+      "id": "plan",
+      "label": "Plan",
+      "type": "text",
+      "placeholder": "e.g. Studio 2 TB",
+      "icon": "category"
+    },
+    {
+      "id": "paid",
+      "label": "Amount paid (one currency)",
+      "type": "number",
+      "required": true,
+      "placeholder": "e.g. 12.50",
+      "icon": "currency"
+    },
+    {
+      "id": "next",
+      "label": "Next renewal",
+      "type": "date",
+      "icon": "date"
+    },
+    {
+      "id": "receipt",
+      "label": "Receipt",
+      "type": "attachment"
+    }
+  ],
+  "report": [
+    {
+      "label": "Payments",
+      "calculation": "count"
+    },
+    {
+      "label": "Services",
+      "calculation": "distinct",
+      "field": "service"
+    },
+    {
+      "label": "Amount paid",
+      "calculation": "sum",
+      "field": "paid"
+    }
+  ]
+}

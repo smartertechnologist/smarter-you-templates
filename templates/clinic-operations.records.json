@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Clinic Operations",
   "titleField": "task",
+  "icon": "health",
+  "subtitleField": "area",
+  "trailingField": "time",
+  "showDividers": false,
   "fields": [
     {
       "id": "task",

@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Restore Drills",
   "titleField": "dataset-alias",
+  "icon": "tools",
+  "subtitleField": "outcome",
+  "trailingField": "recovery-time",
+  "showDividers": false,
   "fields": [
     {
       "id": "dataset-alias",

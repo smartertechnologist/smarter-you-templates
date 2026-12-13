@@ -1,0 +1,57 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Wish List",
+  "icon": "home",
+  "titleField": "item",
+  "subtitleField": "store",
+  "trailingField": "price",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "item",
+      "label": "Item",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Oak writing desk"
+    },
+    {
+      "id": "store",
+      "label": "Store",
+      "type": "text",
+      "icon": "location",
+      "placeholder": "e.g. The Workshop"
+    },
+    {
+      "id": "link",
+      "label": "Product link",
+      "type": "text",
+      "icon": "link",
+      "placeholder": "https://…"
+    },
+    {
+      "id": "price",
+      "label": "Price (one currency)",
+      "type": "number",
+      "icon": "currency",
+      "placeholder": "e.g. 385"
+    },
+    {
+      "id": "notes",
+      "label": "Notes",
+      "type": "text",
+      "placeholder": "e.g. Fits the window alcove"
+    }
+  ],
+  "report": [
+    {
+      "label": "Items saved",
+      "calculation": "count"
+    },
+    {
+      "label": "Stores",
+      "calculation": "distinct",
+      "field": "store"
+    }
+  ]
+}

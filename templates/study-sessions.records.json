@@ -1,0 +1,62 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Study Sessions",
+  "icon": "school",
+  "titleField": "topic",
+  "subtitleField": "subject",
+  "trailingField": "time",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "topic",
+      "label": "Topic",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Portrait lighting",
+      "icon": "book"
+    },
+    {
+      "id": "subject",
+      "label": "Course or subject",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Photography",
+      "icon": "school"
+    },
+    {
+      "id": "time",
+      "label": "Study time",
+      "type": "duration",
+      "icon": "duration"
+    },
+    {
+      "id": "next",
+      "label": "Review next",
+      "type": "text",
+      "placeholder": "e.g. Compare two softbox positions",
+      "icon": "text"
+    },
+    {
+      "id": "notes",
+      "label": "Study materials",
+      "type": "attachment"
+    }
+  ],
+  "report": [
+    {
+      "label": "Sessions",
+      "calculation": "count"
+    },
+    {
+      "label": "Subjects",
+      "calculation": "distinct",
+      "field": "subject"
+    },
+    {
+      "label": "Study time",
+      "calculation": "sum",
+      "field": "time"
+    }
+  ]
+}

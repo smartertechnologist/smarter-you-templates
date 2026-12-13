@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Teaching Labs",
   "titleField": "class-title",
+  "icon": "science",
+  "subtitleField": "delivery-mode",
+  "trailingField": "attendance-count",
+  "showDividers": false,
   "fields": [
     {
       "id": "class-title",

@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Language Practice",
   "titleField": "activity",
+  "icon": "speaking",
+  "subtitleField": "language",
+  "trailingField": "practice-time",
+  "showDividers": false,
   "fields": [
     {
       "id": "activity",

@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Accessibility Audits",
   "titleField": "interface-area",
+  "icon": "presentation",
+  "subtitleField": "assistive-mode",
+  "trailingField": "new-issues-logged",
+  "showDividers": false,
   "fields": [
     {
       "id": "interface-area",
@@ -35,6 +39,11 @@
       "label": "Audit time",
       "type": "duration",
       "icon": "duration"
+    },
+    {
+      "id": "evidence",
+      "label": "Audit notes and screenshots",
+      "type": "attachment"
     }
   ],
   "report": [

@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Account Reconciliations",
   "titleField": "account-label",
+  "icon": "work",
+  "subtitleField": "outcome",
+  "trailingField": "time-spent",
+  "showDividers": false,
   "fields": [
     {
       "id": "account-label",
@@ -33,6 +37,11 @@
       "id": "notes",
       "label": "Notes",
       "type": "text"
+    },
+    {
+      "id": "supporting-files",
+      "label": "Supporting files",
+      "type": "attachment"
     }
   ],
   "report": [

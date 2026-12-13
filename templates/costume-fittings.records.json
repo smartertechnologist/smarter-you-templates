@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Costume Fittings",
   "titleField": "costume",
+  "icon": "art",
+  "subtitleField": "production",
+  "trailingField": "fitting-time",
+  "showDividers": false,
   "fields": [
     {
       "id": "costume",

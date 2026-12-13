@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Tool Loans",
   "titleField": "tool",
+  "icon": "tools",
+  "subtitleField": "borrower-label",
+  "trailingField": "return-due",
+  "showDividers": false,
   "fields": [
     {
       "id": "tool",

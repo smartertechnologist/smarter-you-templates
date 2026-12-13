@@ -3,6 +3,9 @@
   "version": 1,
   "name": "Saved Links",
   "titleField": "title",
+  "icon": "book",
+  "subtitleField": "category",
+  "showDividers": false,
   "fields": [
     {
       "id": "title",
@@ -31,6 +34,13 @@
         "Other"
       ],
       "icon": "category"
+    },
+    {
+      "id": "note",
+      "label": "Why I saved it",
+      "type": "text",
+      "placeholder": "e.g. Try the opening layout on the portfolio page",
+      "icon": "text"
     }
   ],
   "report": [

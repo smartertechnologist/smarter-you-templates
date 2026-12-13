@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Photo Shoots",
   "titleField": "shoot",
+  "icon": "art",
+  "subtitleField": "location",
+  "trailingField": "shooting-time",
+  "showDividers": false,
   "fields": [
     {
       "id": "shoot",
@@ -30,6 +34,11 @@
       "label": "Images selected",
       "type": "number",
       "icon": "quantity"
+    },
+    {
+      "id": "brief",
+      "label": "Shoot brief",
+      "type": "attachment"
     }
   ],
   "report": [

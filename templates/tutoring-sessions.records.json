@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Tutoring Sessions",
   "titleField": "topic",
+  "icon": "school",
+  "subtitleField": "learner-alias",
+  "trailingField": "teaching-time",
+  "showDividers": false,
   "fields": [
     {
       "id": "topic",

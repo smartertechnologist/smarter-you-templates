@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Volunteer Shifts",
   "titleField": "program",
+  "icon": "volunteer",
+  "subtitleField": "role",
+  "trailingField": "time",
+  "showDividers": false,
   "fields": [
     {
       "id": "program",

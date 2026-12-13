@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Release Checks",
   "titleField": "check",
+  "icon": "tools",
+  "subtitleField": "release",
+  "trailingField": "result",
+  "showDividers": false,
   "fields": [
     {
       "id": "check",
@@ -33,6 +37,11 @@
       "id": "details",
       "label": "Details",
       "type": "text"
+    },
+    {
+      "id": "report",
+      "label": "Test report",
+      "type": "attachment"
     }
   ],
   "report": [

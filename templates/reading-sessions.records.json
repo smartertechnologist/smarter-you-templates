@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Reading Sessions",
   "titleField": "title",
+  "icon": "book",
+  "subtitleField": "",
+  "trailingField": "time",
+  "showDividers": false,
   "fields": [
     {
       "id": "title",

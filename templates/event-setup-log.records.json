@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Event Setup Log",
   "titleField": "activity",
+  "icon": "group",
+  "subtitleField": "event",
+  "trailingField": "time",
+  "showDividers": false,
   "fields": [
     {
       "id": "activity",

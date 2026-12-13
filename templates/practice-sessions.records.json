@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Practice Sessions",
   "titleField": "skill",
+  "icon": "music",
+  "subtitleField": "exercise",
+  "trailingField": "practice-time",
+  "showDividers": false,
   "fields": [
     {
       "id": "skill",

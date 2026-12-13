@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Kiln Firings",
   "titleField": "firing-program",
+  "icon": "art",
+  "subtitleField": "clay-body",
+  "trailingField": "pieces-fired",
+  "showDividers": false,
   "fields": [
     {
       "id": "firing-program",

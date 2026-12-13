@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Parts Receipts",
   "titleField": "part-code",
+  "icon": "tools",
+  "subtitleField": "storage-zone",
+  "trailingField": "units-accepted",
+  "showDividers": false,
   "fields": [
     {
       "id": "part-code",
@@ -32,6 +36,11 @@
       "label": "Storage zone",
       "type": "text",
       "icon": "location"
+    },
+    {
+      "id": "delivery-note",
+      "label": "Delivery note",
+      "type": "attachment"
     }
   ],
   "report": [

@@ -1,0 +1,70 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Travel Expenses",
+  "icon": "travel",
+  "titleField": "item",
+  "subtitleField": "trip",
+  "trailingField": "cost",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "item",
+      "label": "Expense",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Train to the airport",
+      "icon": "transport"
+    },
+    {
+      "id": "trip",
+      "label": "Trip",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Spring workshop",
+      "icon": "travel"
+    },
+    {
+      "id": "category",
+      "label": "Category",
+      "type": "choice",
+      "choices": [
+        "Transport",
+        "Accommodation",
+        "Meals",
+        "Activities",
+        "Other"
+      ],
+      "icon": "category"
+    },
+    {
+      "id": "cost",
+      "label": "Cost (one currency)",
+      "type": "number",
+      "required": true,
+      "placeholder": "e.g. 18.50",
+      "icon": "currency"
+    },
+    {
+      "id": "receipt",
+      "label": "Receipts",
+      "type": "attachment"
+    }
+  ],
+  "report": [
+    {
+      "label": "Expenses",
+      "calculation": "count"
+    },
+    {
+      "label": "Trips",
+      "calculation": "distinct",
+      "field": "trip"
+    },
+    {
+      "label": "Total spent",
+      "calculation": "sum",
+      "field": "cost"
+    }
+  ]
+}

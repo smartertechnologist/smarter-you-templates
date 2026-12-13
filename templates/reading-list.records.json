@@ -1,0 +1,62 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Reading List",
+  "icon": "book",
+  "titleField": "title",
+  "subtitleField": "source",
+  "trailingField": "status",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "title",
+      "label": "Title",
+      "type": "text",
+      "required": true,
+      "icon": "book",
+      "placeholder": "e.g. A quieter way to read"
+    },
+    {
+      "id": "source",
+      "label": "Publication",
+      "type": "text",
+      "icon": "group",
+      "placeholder": "e.g. Field Notes"
+    },
+    {
+      "id": "link",
+      "label": "Article link",
+      "type": "text",
+      "icon": "link",
+      "placeholder": "https://…"
+    },
+    {
+      "id": "status",
+      "label": "Status",
+      "type": "choice",
+      "choices": [
+        "To read",
+        "Reading",
+        "Finished"
+      ],
+      "icon": "category"
+    },
+    {
+      "id": "minutes",
+      "label": "Reading time",
+      "type": "duration",
+      "icon": "time"
+    }
+  ],
+  "report": [
+    {
+      "label": "Articles saved",
+      "calculation": "count"
+    },
+    {
+      "label": "Reading time",
+      "calculation": "sum",
+      "field": "minutes"
+    }
+  ]
+}

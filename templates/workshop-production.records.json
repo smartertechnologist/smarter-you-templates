@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Workshop Production",
   "titleField": "product",
+  "icon": "tools",
+  "subtitleField": "batch-reference",
+  "trailingField": "finished-units",
+  "showDividers": false,
   "fields": [
     {
       "id": "product",

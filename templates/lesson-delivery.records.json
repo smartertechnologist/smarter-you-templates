@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Lesson Delivery",
   "titleField": "lesson",
+  "icon": "school",
+  "subtitleField": "class-or-group",
+  "trailingField": "teaching-time",
+  "showDividers": false,
   "fields": [
     {
       "id": "lesson",
@@ -30,6 +34,11 @@
       "id": "reflection",
       "label": "Reflection",
       "type": "text"
+    },
+    {
+      "id": "materials",
+      "label": "Lesson materials",
+      "type": "attachment"
     }
   ],
   "report": [

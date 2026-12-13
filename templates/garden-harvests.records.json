@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Garden Harvests",
   "titleField": "crop",
+  "icon": "garden",
+  "subtitleField": "bed-or-plot",
+  "trailingField": "harvest-weight",
+  "showDividers": false,
   "fields": [
     {
       "id": "crop",

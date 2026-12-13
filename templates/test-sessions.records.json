@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Test Sessions",
   "titleField": "test-objective",
+  "icon": "tools",
+  "subtitleField": "product-area",
+  "trailingField": "test-time",
+  "showDividers": false,
   "fields": [
     {
       "id": "test-objective",
@@ -28,6 +32,11 @@
       "id": "observations",
       "label": "Observations",
       "type": "text"
+    },
+    {
+      "id": "evidence",
+      "label": "Screenshots and logs",
+      "type": "attachment"
     }
   ],
   "report": [

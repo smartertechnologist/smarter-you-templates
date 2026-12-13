@@ -1,0 +1,55 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Watchlist",
+  "icon": "presentation",
+  "titleField": "title",
+  "subtitleField": "service",
+  "trailingField": "status",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "title",
+      "label": "Title",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Open highways"
+    },
+    {
+      "id": "service",
+      "label": "Streaming service",
+      "type": "text",
+      "icon": "presentation",
+      "placeholder": "e.g. Cinema Club"
+    },
+    {
+      "id": "link",
+      "label": "Watch link",
+      "type": "text",
+      "icon": "link",
+      "placeholder": "https://…"
+    },
+    {
+      "id": "status",
+      "label": "Status",
+      "type": "choice",
+      "choices": [
+        "Saved",
+        "Watching",
+        "Watched"
+      ]
+    },
+    {
+      "id": "rating",
+      "label": "My rating",
+      "type": "number",
+      "placeholder": "e.g. 8.5"
+    }
+  ],
+  "report": [
+    {
+      "label": "Titles added",
+      "calculation": "count"
+    }
+  ]
+}

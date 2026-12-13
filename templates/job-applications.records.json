@@ -1,0 +1,70 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Job Applications",
+  "icon": "work",
+  "titleField": "role",
+  "subtitleField": "company",
+  "trailingField": "stage",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "role",
+      "label": "Role",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Product designer",
+      "icon": "work"
+    },
+    {
+      "id": "company",
+      "label": "Organisation",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Riverside Studio",
+      "icon": "group"
+    },
+    {
+      "id": "stage",
+      "label": "Stage",
+      "type": "choice",
+      "choices": [
+        "Applied",
+        "Interview",
+        "Offer",
+        "Closed",
+        "Withdrawn"
+      ],
+      "icon": "category"
+    },
+    {
+      "id": "next",
+      "label": "Next conversation",
+      "type": "date",
+      "icon": "date"
+    },
+    {
+      "id": "url",
+      "label": "Listing link",
+      "type": "text",
+      "placeholder": "https://…",
+      "icon": "link"
+    },
+    {
+      "id": "files",
+      "label": "Application documents",
+      "type": "attachment"
+    }
+  ],
+  "report": [
+    {
+      "label": "Applications",
+      "calculation": "count"
+    },
+    {
+      "label": "Organisations",
+      "calculation": "distinct",
+      "field": "company"
+    }
+  ]
+}

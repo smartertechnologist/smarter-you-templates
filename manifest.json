@@ -5,7 +5,7 @@
     {
       "name": "Accessibility Audits",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/accessibility-audits.records.json",
       "summary": "One audit session for an interface",
       "cover": "covers/software.jpg"
@@ -13,7 +13,7 @@
     {
       "name": "Account Reconciliations",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/account-reconciliations.records.json",
       "summary": "One reconciliation session and its outcome",
       "cover": "covers/desk.jpg"
@@ -21,15 +21,23 @@
     {
       "name": "Appliance Service",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/appliance-service.records.json",
       "summary": "One service visit with costs in a single currency",
       "cover": "covers/utility.jpg"
     },
     {
+      "name": "Client Deliveries",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/client-deliveries.records.json",
+      "summary": "One delivery to a client, with its link and approval status",
+      "cover": "covers/studio.jpg"
+    },
+    {
       "name": "Client Work Log",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/client-work-log.records.json",
       "summary": "One work session with a client and the time spent",
       "cover": "covers/desk.jpg"
@@ -37,15 +45,23 @@
     {
       "name": "Clinic Operations",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/clinic-operations.records.json",
       "summary": "One administrative task, such as supplies, equipment, or training",
       "cover": "covers/clinic.jpg"
     },
     {
+      "name": "Code Reviews",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/code-reviews.records.json",
+      "summary": "One code review, with its outcome and time spent",
+      "cover": "covers/software.jpg"
+    },
+    {
       "name": "Costume Fittings",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/costume-fittings.records.json",
       "summary": "One costume fitting and its adjustments",
       "cover": "covers/textiles.jpg"
@@ -53,7 +69,7 @@
     {
       "name": "Design Critiques",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/design-critiques.records.json",
       "summary": "One critique of a design artifact",
       "cover": "covers/studio.jpg"
@@ -61,7 +77,7 @@
     {
       "name": "Equipment Checks",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/equipment-checks.records.json",
       "summary": "One routine lab or workshop equipment check",
       "cover": "covers/workbench.jpg"
@@ -69,7 +85,7 @@
     {
       "name": "Event Setup Log",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/event-setup-log.records.json",
       "summary": "One event preparation activity",
       "cover": "covers/desk.jpg"
@@ -77,7 +93,7 @@
     {
       "name": "Field Observations",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/field-observations.records.json",
       "summary": "One observation made during a field visit",
       "cover": "covers/garden.jpg"
@@ -85,7 +101,7 @@
     {
       "name": "Garden Harvests",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/garden-harvests.records.json",
       "summary": "One crop weighed at harvest",
       "cover": "covers/garden.jpg"
@@ -93,23 +109,39 @@
     {
       "name": "Grant Applications",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/grant-applications.records.json",
       "summary": "One submitted funding application in a single currency",
       "cover": "covers/desk.jpg"
     },
     {
+      "name": "Home Inventory",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/home-inventory.records.json",
+      "summary": "One item, its location, warranty and paperwork",
+      "cover": "covers/utility.jpg"
+    },
+    {
       "name": "Invoice Register",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/invoice-register.records.json",
       "summary": "One issued invoice in a single currency",
       "cover": "covers/desk.jpg"
     },
     {
+      "name": "Job Applications",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/job-applications.records.json",
+      "summary": "One application and its current stage",
+      "cover": "covers/desk.jpg"
+    },
+    {
       "name": "Kiln Firings",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/kiln-firings.records.json",
       "summary": "One firing of a kiln load",
       "cover": "covers/studio.jpg"
@@ -117,7 +149,7 @@
     {
       "name": "Language Practice",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/language-practice.records.json",
       "summary": "One language practice activity",
       "cover": "covers/library.jpg"
@@ -125,7 +157,7 @@
     {
       "name": "Lesson Delivery",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/lesson-delivery.records.json",
       "summary": "One lesson taught to a class or group",
       "cover": "covers/classroom.jpg"
@@ -133,7 +165,7 @@
     {
       "name": "Museum Visits",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/museum-visits.records.json",
       "summary": "One visit and a highlight worth remembering",
       "cover": "covers/studio.jpg"
@@ -141,23 +173,47 @@
     {
       "name": "Parts Receipts",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/parts-receipts.records.json",
       "summary": "One received part line with accepted and rejected units",
       "cover": "covers/workbench.jpg"
     },
     {
+      "name": "Pet Care",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/pet-care.records.json",
+      "summary": "One walk, grooming visit or other care activity",
+      "cover": "covers/garden.jpg"
+    },
+    {
       "name": "Photo Shoots",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/photo-shoots.records.json",
       "summary": "One photography session",
       "cover": "covers/studio.jpg"
     },
     {
+      "name": "Places to Visit",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/places-to-visit.records.json",
+      "summary": "One place to visit, with a map link and a tip",
+      "cover": "covers/road.jpg"
+    },
+    {
+      "name": "Podcast Queue",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/podcast-queue.records.json",
+      "summary": "One episode, with a link and a place to resume",
+      "cover": "covers/library.jpg"
+    },
+    {
       "name": "Practice Sessions",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/practice-sessions.records.json",
       "summary": "One focused practice session for a skill",
       "cover": "covers/library.jpg"
@@ -165,7 +221,7 @@
     {
       "name": "Professional Learning",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/professional-learning.records.json",
       "summary": "One completed learning activity",
       "cover": "covers/library.jpg"
@@ -173,15 +229,23 @@
     {
       "name": "Project Decisions",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/project-decisions.records.json",
       "summary": "One design or engineering decision, with a rationale",
       "cover": "covers/desk.jpg"
     },
     {
+      "name": "Reading List",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/reading-list.records.json",
+      "summary": "One article, its link and reading status",
+      "cover": "covers/library.jpg"
+    },
+    {
       "name": "Reading Sessions",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/reading-sessions.records.json",
       "summary": "One reading session, with pages read during that session",
       "cover": "covers/library.jpg"
@@ -189,7 +253,7 @@
     {
       "name": "Recipe Trials",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/recipe-trials.records.json",
       "summary": "One trial of a dish and the changes to try next",
       "cover": "covers/garden.jpg"
@@ -197,7 +261,7 @@
     {
       "name": "Release Checks",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/release-checks.records.json",
       "summary": "One software verification run, with its result",
       "cover": "covers/software.jpg"
@@ -205,7 +269,7 @@
     {
       "name": "Repair Jobs",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/repair-jobs.records.json",
       "summary": "One repair job or service visit",
       "cover": "covers/workbench.jpg"
@@ -213,7 +277,7 @@
     {
       "name": "Restore Drills",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/restore-drills.records.json",
       "summary": "One recovery exercise on a test dataset",
       "cover": "covers/software.jpg"
@@ -221,7 +285,7 @@
     {
       "name": "Saved Links",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/saved-links.records.json",
       "summary": "One resource worth revisiting",
       "cover": "covers/library.jpg"
@@ -229,15 +293,31 @@
     {
       "name": "Spending Log",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/spending-log.records.json",
       "summary": "One expense, using the same currency throughout the collection",
       "cover": "covers/desk.jpg"
     },
     {
+      "name": "Study Sessions",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/study-sessions.records.json",
+      "summary": "One study session and what to revise next",
+      "cover": "covers/classroom.jpg"
+    },
+    {
+      "name": "Subscription Payments",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/subscription-payments.records.json",
+      "summary": "One charge and its next renewal date, in a single currency",
+      "cover": "covers/desk.jpg"
+    },
+    {
       "name": "Teaching Labs",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/teaching-labs.records.json",
       "summary": "One practical class with an attendance count",
       "cover": "covers/classroom.jpg"
@@ -245,7 +325,7 @@
     {
       "name": "Test Sessions",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/test-sessions.records.json",
       "summary": "One exploratory software testing session",
       "cover": "covers/software.jpg"
@@ -253,7 +333,7 @@
     {
       "name": "Tool Loans",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/tool-loans.records.json",
       "summary": "One tool lent to a borrower",
       "cover": "covers/workbench.jpg"
@@ -261,15 +341,23 @@
     {
       "name": "Training Runs",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/training-runs.records.json",
       "summary": "One completed run",
       "cover": "covers/track.jpg"
     },
     {
+      "name": "Travel Expenses",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/travel-expenses.records.json",
+      "summary": "One trip expense and receipt, using a single currency",
+      "cover": "covers/road.jpg"
+    },
+    {
       "name": "Tutoring Sessions",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/tutoring-sessions.records.json",
       "summary": "One tutoring session and the topic to revisit",
       "cover": "covers/classroom.jpg"
@@ -277,7 +365,7 @@
     {
       "name": "Vehicle Mileage",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/vehicle-mileage.records.json",
       "summary": "One completed journey",
       "cover": "covers/road.jpg"
@@ -285,15 +373,31 @@
     {
       "name": "Volunteer Shifts",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/volunteer-shifts.records.json",
       "summary": "One shift for a program or organization",
       "cover": "covers/desk.jpg"
     },
     {
+      "name": "Watchlist",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/watchlist.records.json",
+      "summary": "One film or series, with a link and a rating",
+      "cover": "covers/studio.jpg"
+    },
+    {
+      "name": "Wish List",
+      "author": "smarter",
+      "version": "1.0.0",
+      "path": "templates/wish-list.records.json",
+      "summary": "One item to save, with a shop, price and link",
+      "cover": "covers/textiles.jpg"
+    },
+    {
       "name": "Workshop Production",
       "author": "smarter",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "templates/workshop-production.records.json",
       "summary": "One completed batch of finished goods",
       "cover": "covers/workbench.jpg"

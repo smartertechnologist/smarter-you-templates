@@ -1,0 +1,69 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Podcast Queue",
+  "icon": "speaking",
+  "titleField": "episode",
+  "subtitleField": "show",
+  "trailingField": "status",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "episode",
+      "label": "Episode",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Photographing quiet streets",
+      "icon": "speaking"
+    },
+    {
+      "id": "show",
+      "label": "Podcast",
+      "type": "text",
+      "placeholder": "e.g. The Sound Walk",
+      "icon": "music"
+    },
+    {
+      "id": "status",
+      "label": "Status",
+      "type": "choice",
+      "choices": [
+        "Queued",
+        "Listening",
+        "Finished"
+      ],
+      "icon": "category"
+    },
+    {
+      "id": "position",
+      "label": "Resume at",
+      "type": "duration",
+      "icon": "duration"
+    },
+    {
+      "id": "url",
+      "label": "Episode link",
+      "type": "text",
+      "placeholder": "https://…",
+      "icon": "link"
+    },
+    {
+      "id": "notes",
+      "label": "Takeaway",
+      "type": "text",
+      "placeholder": "e.g. Explore one street at three different times",
+      "icon": "text"
+    }
+  ],
+  "report": [
+    {
+      "label": "Episodes saved",
+      "calculation": "count"
+    },
+    {
+      "label": "Podcasts",
+      "calculation": "distinct",
+      "field": "show"
+    }
+  ]
+}

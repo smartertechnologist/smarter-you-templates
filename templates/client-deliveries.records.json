@@ -1,0 +1,69 @@
+{
+  "format": "smarter-you-records",
+  "version": 1,
+  "name": "Client Deliveries",
+  "icon": "work",
+  "titleField": "deliverable",
+  "subtitleField": "client",
+  "trailingField": "status",
+  "showDividers": false,
+  "fields": [
+    {
+      "id": "deliverable",
+      "label": "Deliverable",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Pottery studio portraits",
+      "icon": "art"
+    },
+    {
+      "id": "client",
+      "label": "Client",
+      "type": "text",
+      "required": true,
+      "placeholder": "e.g. Clay House",
+      "icon": "person"
+    },
+    {
+      "id": "status",
+      "label": "Status",
+      "type": "choice",
+      "choices": [
+        "Sent",
+        "Changes requested",
+        "Approved"
+      ],
+      "icon": "category"
+    },
+    {
+      "id": "url",
+      "label": "Delivery link",
+      "type": "text",
+      "placeholder": "https://…",
+      "icon": "link"
+    },
+    {
+      "id": "notes",
+      "label": "Feedback",
+      "type": "text",
+      "placeholder": "e.g. Supply three square crops",
+      "icon": "text"
+    },
+    {
+      "id": "proof",
+      "label": "Delivery confirmation",
+      "type": "attachment"
+    }
+  ],
+  "report": [
+    {
+      "label": "Deliveries",
+      "calculation": "count"
+    },
+    {
+      "label": "Clients",
+      "calculation": "distinct",
+      "field": "client"
+    }
+  ]
+}

@@ -3,6 +3,10 @@
   "version": 1,
   "name": "Vehicle Mileage",
   "titleField": "trip-purpose",
+  "icon": "transport",
+  "subtitleField": "vehicle",
+  "trailingField": "distance",
+  "showDividers": false,
   "fields": [
     {
       "id": "trip-purpose",

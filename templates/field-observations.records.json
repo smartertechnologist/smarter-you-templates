@@ -3,6 +3,9 @@
   "version": 1,
   "name": "Field Observations",
   "titleField": "observation",
+  "icon": "science",
+  "subtitleField": "site",
+  "showDividers": false,
   "fields": [
     {
       "id": "observation",
@@ -28,6 +31,11 @@
       "id": "follow-up",
       "label": "Follow-up",
       "type": "text"
+    },
+    {
+      "id": "notes",
+      "label": "Field notes",
+      "type": "attachment"
     }
   ],
   "report": [
